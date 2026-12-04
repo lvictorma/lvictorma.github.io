@@ -1,35 +1,36 @@
 
-# 🌐 LVICTOR Translations — Portal Oficial
+![Soldier Dream Projects](https://lvictorma.github.io/assets/img/brand/sd-banner.png)
 
-Portal oficial da LVICTOR Translations, projeto independente dedicado à tradução e localização de jogos clássicos para português brasileiro.
+## Sobre
 
-## 🎮 Conteúdo do portal
+Soldier Dream Projects é uma iniciativa independente dedicada ao desenvolvimento de sistemas, aplicações web, ferramentas e traduções de jogos clássicos.
 
-- Catálogo de traduções.
-- Downloads de patches.
-- Capturas de tela.
-- Instruções de instalação.
-- Histórico de versões.
-- Ferramentas de ROM Hacking.
-- Comunicação de erros e sugestões.
+## Áreas de atuação
 
-## 🔗 Acesse o portal
+### DEV
+Desenvolvimento de sistemas, aplicativos, automações e ferramentas.
+
+### RETRO
+Traduções PT-BR, ROM Hacking e preservação de jogos clássicos.
+
+### WEB
+Desenvolvimento de sites, portais e aplicações web.
+
+## Projetos
+
+| Projeto | Plataforma | Status |
+|---|---|---|
+| [Saint Seiya Paradise](https://github.com/lvictorma/saint-seiya-paradise-ptbr) | Game Boy | Em desenvolvimento |
+| [Saint Seiya Perfect Edition](https://github.com/lvictorma/saint-seiya-perfect-edition-ptbr) | WonderSwan Color | Em desenvolvimento |
+
+## Portal oficial
 
 https://lvictorma.github.io
 
-## 💻 Tecnologias
-
-- HTML5
-- CSS3
-- JavaScript
-- GitHub Pages
-
-## 📌 Aviso legal
-
-Projeto independente, gratuito e sem vínculo com os detentores dos direitos autorais dos jogos.
-
-Não distribuímos ROMs completas. As traduções são disponibilizadas exclusivamente em formato de patch.
-
 ---
 
-© LVICTOR Translations
+**Soldier Dream Projects**
+
+Inovação e Nostalgia
+
+DEV • RETRO • WEB
